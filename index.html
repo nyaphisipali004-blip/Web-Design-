@@ -118,6 +118,60 @@
             margin-bottom: 0;
         }
 
+        .learning {
+            margin-top: 40px;
+        }
+
+        .learning-intro {
+            margin: -8px 0 20px;
+        }
+
+        .css-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .css-card {
+            padding: 22px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 8px 22px rgba(21, 50, 74, 0.08);
+        }
+
+        .css-card h3 {
+            margin-top: 0;
+            color: var(--blue);
+        }
+
+        .css-card p {
+            margin-bottom: 0;
+        }
+
+        .example {
+            margin-top: 20px;
+            padding: 24px;
+            border-radius: 10px;
+            background-color: var(--sky);
+        }
+
+        .example h3 {
+            margin: 0 0 10px;
+            color: var(--navy);
+        }
+
+        pre {
+            overflow-x: auto;
+            margin: 16px 0 0;
+            padding: 14px;
+            border-radius: 6px;
+            background-color: white;
+        }
+
+        code {
+            font-family: Consolas, Monaco, monospace;
+        }
+
         footer {
             margin-top: 48px;
             padding: 20px;
@@ -152,6 +206,10 @@
             .grid {
                 grid-template-columns: 1fr;
             }
+
+            .css-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -162,6 +220,7 @@
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#budgeting">Budgeting</a></li>
+                <li><a href="#css-basics">CSS Basics</a></li>
             </ul>
         </nav>
     </header>
@@ -179,8 +238,8 @@
             <section class="card" id="budgeting">
                 <h2>Budgeting</h2>
                 <p>
-                    A budget is a model used to save money and limit unplanned expenses.
-                    It is written before month-end for the best results.
+                    A budget is a plan for saving money and limiting unplanned expenses.
+                    Write it before the end of the month for the best results.
                 </p>
             </section>
 
@@ -192,6 +251,61 @@
                 </p>
             </section>
         </div>
+
+        <section class="learning" id="css-basics">
+            <h2>CSS Basics</h2>
+            <p class="learning-intro">
+                CSS controls how a webpage looks. These properties help make this page
+                attractive, organised and easy to read.
+            </p>
+
+            <div class="css-grid">
+                <article class="css-card">
+                    <h3>Background color</h3>
+                    <p>
+                        The <code>background-color</code> property adds color to a page
+                        or section. Here, light blue highlights the finance cards.
+                    </p>
+                </article>
+                <article class="css-card">
+                    <h3>Font size</h3>
+                    <p>
+                        The <code>font-size</code> property controls text size. Larger
+                        headings and readable paragraphs make information easier to follow.
+                    </p>
+                </article>
+                <article class="css-card">
+                    <h3>Text alignment</h3>
+                    <p>
+                        The <code>text-align</code> property positions text to the left,
+                        right or centre. The welcome message is centred for emphasis.
+                    </p>
+                </article>
+            </div>
+
+            <div class="example">
+                <h3>Using margin</h3>
+                <p>
+                    The <code>margin</code> property creates space outside an element.
+                    It separates content, prevents a crowded layout and improves readability.
+                    For example, this rule gives a heading space on every side:
+                </p>
+                <pre><code>h1 {
+    margin: 20px;
+}</code></pre>
+            </div>
+
+            <div class="example">
+                <h3>Explore the page with DevTools</h3>
+                <p>
+                    In Google Chrome, right-click a heading and choose <strong>Inspect</strong>.
+                    In the Elements panel, select the heading and edit its color or font size
+                    in the Styles section. Changes appear immediately and do not alter the
+                    original file, making DevTools useful for testing styles and finding
+                    visual issues.
+                </p>
+            </div>
+        </section>
     </main>
 
     <footer>
