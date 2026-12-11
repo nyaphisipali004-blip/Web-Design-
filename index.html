@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Nyaphisi | Personal Finance</title>
+    <style>
+        :root {
+            --navy: #15324a;
+            --blue: #23679a;
+            --sky: #dceef8;
+            --gold: #d9a441;
+            --cream: #f7f9fb;
+            --text: #263746;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--text);
+            background-color: var(--cream);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--navy);
+            color: white;
+            padding: 18px 5%;
+        }
+
+        nav {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .brand span {
+            color: var(--gold);
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 24px;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #bfe1f5;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+
+        .hero {
+            margin-bottom: 36px;
+            padding: 52px 48px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #e8f4fb, #b9daf0);
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            color: var(--blue);
+            font-size: 42px;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 18px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            padding: 28px;
+            border-left: 6px solid var(--gold);
+            border-radius: 10px;
+            background-color: var(--sky);
+            box-shadow: 0 8px 22px rgba(21, 50, 74, 0.08);
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--navy);
+        }
+
+        .card p {
+            margin-bottom: 0;
+        }
+
+        .learning {
+            margin-top: 40px;
+        }
+
+        .learning-intro {
+            margin: -8px 0 20px;
+        }
+
+        .css-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .css-card {
+            padding: 22px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 8px 22px rgba(21, 50, 74, 0.08);
+        }
+
+        .css-card h3 {
+            margin-top: 0;
+            color: var(--blue);
+        }
+
+        .css-card p {
+            margin-bottom: 0;
+        }
+
+        .example {
+            margin-top: 20px;
+            padding: 24px;
+            border-radius: 10px;
+            background-color: var(--sky);
+        }
+
+        .example h3 {
+            margin: 0 0 10px;
+            color: var(--navy);
+        }
+
+        pre {
+            overflow-x: auto;
+            margin: 16px 0 0;
+            padding: 14px;
+            border-radius: 6px;
+            background-color: white;
+        }
+
+        code {
+            font-family: Consolas, Monaco, monospace;
+        }
+
+        footer {
+            margin-top: 48px;
+            padding: 20px;
+            background-color: var(--navy);
+            color: white;
+            text-align: center;
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                align-items: flex-start;
+                gap: 12px;
+                flex-direction: column;
+            }
+
+            nav ul {
+                gap: 16px;
+            }
+
+            main {
+                padding: 24px 16px;
+            }
+
+            .hero {
+                padding: 36px 20px;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .css-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav aria-label="Main navigation">
+            <a class="brand" href="#">Nyaphisi<span>.</span></a>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#budgeting">Budgeting</a></li>
+                <li><a href="#css-basics">CSS Basics</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="about">
+            <h1>Welcome to Nyaphisi's Web Page</h1>
+            <p>
+                Nyaphisi's webpage is all about keeping finances stable based on
+                fees, debts and other family needs that may place pressure on a salary.
+            </p>
+        </section>
+
+        <div class="grid">
+            <section class="card" id="budgeting">
+                <h2>Budgeting</h2>
+                <p>
+                    A budget is a plan for saving money and limiting unplanned expenses.
+                    Write it before the end of the month for the best results.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Financial Planning</h2>
+                <p>
+                    Setting clear priorities helps families plan for regular fees,
+                    reduce debt and prepare for important needs without financial pressure.
+                </p>
+            </section>
+        </div>
+
+        <section class="learning" id="css-basics">
+            <h2>CSS Basics</h2>
+            <p class="learning-intro">
+                CSS controls how a webpage looks. These properties help make this page
+                attractive, organised and easy to read.
+            </p>
+
+            <div class="css-grid">
+                <article class="css-card">
+                    <h3>Background color</h3>
+                    <p>
+                        The <code>background-color</code> property adds color to a page
+                        or section. Here, light blue highlights the finance cards.
+                    </p>
+                </article>
+                <article class="css-card">
+                    <h3>Font size</h3>
+                    <p>
+                        The <code>font-size</code> property controls text size. Larger
+                        headings and readable paragraphs make information easier to follow.
+                    </p>
+                </article>
+                <article class="css-card">
+                    <h3>Text alignment</h3>
+                    <p>
+                        The <code>text-align</code> property positions text to the left,
+                        right or centre. The welcome message is centred for emphasis.
+                    </p>
+                </article>
+            </div>
+
+            <div class="example">
+                <h3>Using margin</h3>
+                <p>
+                    The <code>margin</code> property creates space outside an element.
+                    It separates content, prevents a crowded layout and improves readability.
+                    For example, this rule gives a heading space on every side:
+                </p>
+                <pre><code>h1 {
+    margin: 20px;
+}</code></pre>
+            </div>
+
+            <div class="example">
+                <h3>Explore the page with DevTools</h3>
+                <p>
+                    In Google Chrome, right-click a heading and choose <strong>Inspect</strong>.
+                    In the Elements panel, select the heading and edit its color or font size
+                    in the Styles section. Changes appear immediately and do not alter the
+                    original file, making DevTools useful for testing styles and finding
+                    visual issues.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <small>Nyaphisi Personal Finance</small>
+    </footer>
+</body>
+</html>
